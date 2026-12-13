@@ -1,4 +1,4 @@
-# PHP + MySQL To-Do App (CRUD)
+# ListLite: PHP + MySQL To-Do App (CRUD)
 
 A simple to-do list web app that shows the four core database operations: create, read, update and delete.
 
